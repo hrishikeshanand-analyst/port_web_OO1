@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hrishikesh Anand — aspiring Data Analyst portfolio, projects, skills and contact information.">
+    <meta name="theme-color" content="#121212">
+    <title>Hrishikesh Anand | Data Analyst Portfolio</title>
+
+    <!-- Faster Google Fonts loading (font itself is imported in style.css) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!--========== UNICONS ==========-->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+
+    <!--========== BOXICONS ==========-->
+    <link href="https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css" rel="stylesheet">
+
+    <!--========== SWIPER CSS ==========-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!--========== MAIN CSS ==========-->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!--========== SIDEBAR ==========-->
+    <div class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-controls="sidebar">
+        <i class="uil uil-bars"></i>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <nav class="nav" aria-label="Main navigation">
+            <div class="nav__logo">
+                <a href="index.html" class="nav__logo-text" aria-label="Home">H A</a>
+            </div>
+
+            <div class="nav__menu">
+                <div class="menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                        <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+                        <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="btn__share">
+                <i class="uil uil-share-alt social__share"></i>
+            </div>
+
+            <div class="nav__close" id="nav-close" aria-label="Close menu">
+                <i class="uil uil-times"></i>
+            </div>
+        </nav>
+    </aside>
+
+    <!--========== MAIN ==========-->
+    <main class="main">
+        <!--===== Home =====-->
+        <section class="home" id="home">
+            <div class="home__container container grid">
+                <div class="home__social">
+                    <span class="home__social-follow"><i class="fa-solid fa-earth-americas skills__icon"></i>Follow Me </span>
+                    <div class="home__social-links">
+                        <!-- Replace each "#" with your real profile URL -->
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in contact__card-icon"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram contact__card-icon"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="home__social-link" aria-label="GitHub">
+                            <i class="fa-brands fa-github contact__card-icon"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!--===== Animated skills marquee =====-->
+                <!-- The track must contain the list EXACTLY TWICE (the CSS animates -50%) -->
+                <div class="skills-marquee" aria-label="Key skills">
+                    <div class="skills-track">
+                        <span class="skill-box"><i class="fa-brands fa-python"></i>Python</span>
+                        <span class="skill-box"><i class="fa-solid fa-database"></i>SQL</span>
+                        <span class="skill-box"><i class="fa-solid fa-chart-column"></i>Power BI</span>
+                        <span class="skill-box"><i class="fa-solid fa-file-excel"></i>Excel</span>
+                        <span class="skill-box"><i class="fa-solid fa-table"></i>Pandas</span>
+                        <span class="skill-box"><i class="fa-solid fa-chart-line"></i>Data Analysis</span>
+
+                        <!-- Duplicate set (hidden from screen readers) -->
+                        <span class="skill-box" aria-hidden="true"><i class="fa-brands fa-python"></i>Python</span>
+                        <span class="skill-box" aria-hidden="true"><i class="fa-solid fa-database"></i>SQL</span>
+                        <span class="skill-box" aria-hidden="true"><i class="fa-solid fa-chart-column"></i>Power BI</span>
+                        <span class="skill-box" aria-hidden="true"><i class="fa-solid fa-file-excel"></i>Excel</span>
+                        <span class="skill-box" aria-hidden="true"><i class="fa-solid fa-table"></i>Pandas</span>
+                        <span class="skill-box" aria-hidden="true"><i class="fa-solid fa-chart-line"></i>Data Analysis</span>
+                    </div>
+                </div>
+
+                <img src="assets/img/home-img.png" alt="Portrait of Hrishikesh Anand" class="home__img">
+
+                <div class="home__data">
+                    <h2 class="home__subtitle"><strong>Aspiring Data Analyst</strong></h2>
+                    <h3>Hi! I'm</h3>
+                    <h1 class="home__title">Hrishikesh <span>Anand</span></h1>
+                    <br>
+                    <p class="home__description"><strong>|&nbsp;Data Cleaning&nbsp; |&nbsp;Data Analysis&nbsp; |&nbsp;Insights Dashboard</strong></p>
+                    <a href="#about" class="button"><i class="fa-solid fa-user button__icon"></i><strong>More About Me</strong></a>
+                </div>
+
+                <div class="my__info">
+                    <div class="info__item">
+                        <i class="fa-brands fa-linkedin info__icon"></i>
+                        <div>
+                            <h3 class="info__title"><strong>&nbsp;Linkedin&nbsp;</strong></h3>
+                            <span class="info__subtitle">&nbsp;+++++&nbsp;</span>
+                        </div>
+                    </div>
+
+                    <div class="info__item">
+                        <i class="fa-solid fa-phone info__icon"></i>
+                        <div>
+                            <h3 class="info__title"><strong>&nbsp;Phone&nbsp;</strong></h3>
+                            <span class="info__subtitle">&nbsp;+++++&nbsp;</span>
+                        </div>
+                    </div>
+
+                    <div class="info__item">
+                        <i class="fa-solid fa-envelope info__icon"></i>
+                        <div>
+                            <h3 class="info__title"><strong>&nbsp;Email&nbsp;</strong></h3>
+                            <span class="info__subtitle">&nbsp;+++++&nbsp;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== About =====-->
+        <section class="about section" id="about">
+            <h2 data-heading="My Intro" class="section__title"><i class="fa-solid fa-circle-info contact__card-icon"></i>&nbsp;About Me</h2>
+
+            <div class="about__container container grid">
+                <img src="assets/img/about-img.png" alt="Hrishikesh Anand working" class="about__img" loading="lazy" decoding="async">
+
+                <div class="about__data">
+                    <h3 class="about__heading"><i class="fa-solid fa-user-tie skills__icon"></i>&nbsp;<strong>I'm Hrishikesh&nbsp;Anand</strong>,<br><i class="fa-solid fa-map-location-dot skills__icon"></i>Bokaro Steel City,&nbsp;Jharkhand,&nbsp;India</h3>
+                    <p class="about__description">Detail-oriented <strong>Data Analyst</strong> skilled in <strong>data analysis, exploratory data analysis (EDA), data cleaning, data transformation, KPI reporting, dashboard development, and operational as well as financial data analysis.</strong><br> Proficient in <strong>tools like SQL, Postgres, Python, Power BI, Advanced Excel, Google Sheets, and Figma,</strong> with hands-on experience in <strong>transforming raw operational and financial datasets into actionable business insights.</strong> Having expertise in <strong>data visualization, statistical analysis, trend analysis, ETL, database querying, and KPI dashboard development.</strong> Having <strong>hands-on experience in supporting data-driven decision-making, business intelligence, operational analytics, and stakeholder reporting.</strong></p>
+
+                    <div class="about__info grid">
+                        <div class="about__box">
+                            <i class="fa-solid fa-ranking-star about__icon"></i>
+                            <h3 class="about__title">Certification</h3>
+                            <span class="about__subtitle">Achievements</span>
+                        </div>
+
+                        <div class="about__box">
+                            <i class="fa-solid fa-suitcase about__icon"></i>
+                            <h3 class="about__title">Projects</h3>
+                            <span class="about__subtitle">Real-time &amp; Practical</span>
+                        </div>
+
+                        <div class="about__box">
+                            <i class="fa-solid fa-headphones about__icon"></i>
+                            <h3 class="about__title">Support</h3>
+                            <span class="about__subtitle">Online 24/7</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <a href="#contact" class="button"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Qualification =====-->
+        <section class="qualification section">
+            <h2 data-heading="My Journey" class="section__title">Work Profile :-</h2>
+
+            <div class="qualification__container container grid">
+
+                <div class="education">
+                    <h3 class="qualification__title">
+                        <i class="fa-solid fa-graduation-cap contact__card-icon"></i> &nbsp;Education
+                    </h3>
+
+                    <div class="timeline">
+                        <div class="timeline__item">
+                            <div class="circle__dot"></div>
+                            <h3 class="timeline__title">Indira Gandhi National Open University (IGNOU)</h3>
+                            <p class="timeline__text">Master of Business Administration</p>
+                            <span class="timeline__date"><i class="fa-solid fa-calendar-days"></i> 2024 ~ 2026</span>
+                        </div>
+
+                        <div class="timeline__item">
+                            <div class="circle__dot"></div>
+                            <h3 class="timeline__title">Binod Bihari Mahto Koylanchal University (BBMKU)</h3>
+                            <p class="timeline__text">Bachelor of Commerce</p>
+                            <span class="timeline__date"><i class="fa-solid fa-calendar-days"></i> 2019 ~ 2022</span>
+                        </div>
+
+                        <div class="timeline__item">
+                            <div class="circle__dot"></div>
+                            <h3 class="timeline__title">S. L. Arya, Inter College</h3>
+                            <p class="timeline__text">Intermediate +2</p>
+                            <span class="timeline__date"><i class="fa-solid fa-calendar-days"></i> 2017 ~ 2019</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience">
+                    <h3 class="qualification__title">
+                        <i class="fa-solid fa-briefcase contact__card-icon"></i> &nbsp;Experience
+                    </h3>
+
+                    <div class="timeline">
+                        <div class="timeline__item">
+                            <div class="circle__dot"></div>
+                            <h3 class="timeline__title">Concentrix Daksh Services India Pvt. Ltd.</h3>
+                            <p class="timeline__text">BPO, Customer Support Representative</p>
+                            <span class="timeline__date"><i class="fa-solid fa-calendar-days"></i> 2023 ~ 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Skills =====-->
+        <section class="skills section" id="skills">
+            <h2 data-heading="Tech. Abilities" class="section__title"><i class="fa-solid fa-gears info__icon"></i>My Skills :-</h2>
+
+            <div class="skills__container container grid">
+                <div class="skills__tabs">
+                    <div class="skills__header skills__active" data-target="#skills-programming">
+                        <i class="fa-solid fa-laptop-code skills__icon"></i>&nbsp;<i class="fa-solid fa-code skills__icon"></i>
+                        <div>
+                            <h3 class="skills__title">Programming / Coding&nbsp;;</h3>
+                            <span class="skills__subtitle">Programming language and coding tools used to automate the analyzing of data structure.</span>
+                        </div>
+                        &nbsp;<i class="fa-solid fa-angles-down skills__arrow"></i>
+                    </div>
+
+                    <div class="skills__header" data-target="#skills-visualization">
+                        <i class="fa-brands fa-think-peaks skills__icon"></i><i class="fa-solid fa-chart-simple skills__icon"></i>
+                        <div>
+                            <h3 class="skills__title">Visualization tools&nbsp;;</h3>
+                            <span class="skills__subtitle">Tools used to design and visualize KPI dashboards for business insights.</span>
+                        </div>
+                        &nbsp;<i class="fa-solid fa-angles-down skills__arrow"></i>
+                    </div>
+
+                    <div class="skills__header" data-target="#skills-query">
+                        <i class="fa-solid fa-database skills__icon"></i><i class="fa-solid fa-server skills__icon"></i>
+                        <div>
+                            <h3 class="skills__title">Query tools&nbsp;;</h3>
+                            <span class="skills__subtitle">Tools used to extract data from databases and information systems.</span>
+                        </div>
+                        &nbsp;<i class="fa-solid fa-angles-down skills__arrow"></i>
+                    </div>
+
+                    <div class="skills__header" data-target="#skills-spreadsheet">
+                        <i class="fa-regular fa-file-excel skills__icon"></i><i class="fa-solid fa-file-csv skills__icon"></i>
+                        <div>
+                            <h3 class="skills__title">Spreadsheet tools&nbsp;;</h3>
+                            <span class="skills__subtitle">Tools used for data analysis and formula oriented calculations.</span>
+                        </div>
+                        &nbsp;<i class="fa-solid fa-angles-down skills__arrow"></i>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <!-- Programming -->
+                    <div class="skills__group skills__active" data-content id="skills-programming">
+                        <div class="skills__list grid">
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Programming language :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-brands fa-python"></i>&nbsp;<strong>Python (.py) ;</strong></h3>
+                                    <span class="skills__number">52%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 52%;"></span></div>
+                            </div>
+
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Coding tools :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-terminal"></i><strong>&nbsp;Jupyter Notebook ;</strong></h3>
+                                    <span class="skills__number">70%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 70%;"></span></div>
+                            </div>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-terminal"></i><strong>&nbsp;Google Colab ;</strong></h3>
+                                    <span class="skills__number">58%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 58%;"></span></div>
+                            </div>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-terminal"></i><strong>&nbsp;VS Code ;</strong></h3>
+                                    <span class="skills__number">45%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 45%;"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visualization -->
+                    <div class="skills__group" data-content id="skills-visualization">
+                        <div class="skills__list grid">
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Visualization tools :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-chart-simple"></i>&nbsp;<strong>Power BI ;</strong></h3>
+                                    <span class="skills__number">82%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 82%;"></span></div>
+                            </div>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-chalkboard"></i>&nbsp;<strong>KPI dashboards ;</strong></h3>
+                                    <span class="skills__number">75%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 75%;"></span></div>
+                            </div>
+
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Designing tool :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-brands fa-figma"></i>&nbsp;<strong>Figma ;</strong></h3>
+                                    <span class="skills__number">70%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 70%;"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Query -->
+                    <div class="skills__group" data-content id="skills-query">
+                        <div class="skills__list grid">
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Query language :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-ring"></i>&nbsp;<strong>SQL ;</strong></h3>
+                                    <span class="skills__number">55%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 55%;"></span></div>
+                            </div>
+
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Query tools :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-database"></i>&nbsp;<strong>PostgreSQL ;</strong></h3>
+                                    <span class="skills__number">52%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 52%;"></span></div>
+                            </div>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-solid fa-server"></i>&nbsp;<strong>MySQL ;</strong></h3>
+                                    <span class="skills__number">48%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 48%;"></span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Spreadsheet -->
+                    <div class="skills__group" data-content id="skills-spreadsheet">
+                        <div class="skills__list grid">
+                            <h3><span><i class="fa-solid fa-qrcode skills__icon"></i><strong>Spreadsheet tools :-</strong></span></h3>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-regular fa-file-excel"></i>&nbsp;<strong>MS Excel ;</strong></h3>
+                                    <span class="skills__number">82%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 82%;"></span></div>
+                            </div>
+
+                            <div class="skills__data">
+                                <div class="skills__titles">
+                                    <h3 class="skills__name"><i class="fa-brands fa-quora"></i>&nbsp;<strong>Power Query ;</strong></h3>
+                                    <span class="skills__number">82%</span>
+                                </div>
+                                <div class="skills__bar"><span class="skills__percentage" style="width: 82%;"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Work =====-->
+        <section class="work section" id="work">
+            <h2 data-heading="Work Sample" class="section__title">Project Directory :-</h2>
+
+            <div class="work__filters">
+                <span class="work__item active-work" data-filter="all">All Projects</span>
+                <span class="work__item" data-filter=".powerbi">Power BI</span>
+                <span class="work__item" data-filter=".python">Python</span>
+                <span class="work__item" data-filter=".sql">SQL</span>
+                <span class="work__item" data-filter=".excel">MS Excel</span>
+            </div>
+
+            <div class="work__container container grid">
+
+                <div class="work__card mix powerbi">
+                    <img src="assets/img/work-1.webp" alt="Work title 1 preview" class="work__img" loading="lazy" decoding="async">
+                    <h3 class="work__title">work title 1</h3>
+                    <span class="work__button">Explore <i class="uil uil-arrow-right work__button-icon"></i></span>
+
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Title 1</h3>
+                        <p class="details__description">(detail to be updated 1)</p>
+                        <ul class="details__info">
+                            <li>(active status) <span>(data insrt)1</span></li>
+                            <li>tech used <span>data 1</span></li>
+                            <li>work <span>working1</span></li>
+                            <li>data_insert <span><a href="#">111111</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work__card mix powerbi">
+                    <img src="assets/img/work-2.webp" alt="Work title 2 preview" class="work__img" loading="lazy" decoding="async">
+                    <h3 class="work__title">work title 2</h3>
+                    <span class="work__button">Explore <i class="uil uil-arrow-right work__button-icon"></i></span>
+
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Title 2</h3>
+                        <p class="details__description">(detail to be updated 2)</p>
+                        <ul class="details__info">
+                            <li>(active status) <span>(data insrt)2</span></li>
+                            <li>tech used <span>data 2</span></li>
+                            <li>work <span>working2</span></li>
+                            <li>data_insert <span><a href="#">22222</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work__card mix python">
+                    <img src="assets/img/work-3.webp" alt="Work title 3 preview" class="work__img" loading="lazy" decoding="async">
+                    <h3 class="work__title">work title 3</h3>
+                    <span class="work__button">Explore <i class="uil uil-arrow-right work__button-icon"></i></span>
+
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Title 3</h3>
+                        <p class="details__description">(detail to be updated 3)</p>
+                        <ul class="details__info">
+                            <li>(active status) <span>(data insrt)3</span></li>
+                            <li>tech used <span>data 3</span></li>
+                            <li>work <span>working3</span></li>
+                            <li>data_insert <span><a href="#">3333333</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work__card mix python">
+                    <img src="assets/img/work-4.webp" alt="Work title 4 preview" class="work__img" loading="lazy" decoding="async">
+                    <h3 class="work__title">work title 4</h3>
+                    <span class="work__button">Explore <i class="uil uil-arrow-right work__button-icon"></i></span>
+
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Title 4</h3>
+                        <p class="details__description">(detail to be updated 4)</p>
+                        <ul class="details__info">
+                            <li>(active status) <span>(data insrt)4</span></li>
+                            <li>tech used <span>data 4</span></li>
+                            <li>work <span>working4</span></li>
+                            <li>data_insert <span><a href="#">4444444</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work__card mix sql">
+                    <img src="assets/img/work-5.webp" alt="Work title 5 preview" class="work__img" loading="lazy" decoding="async">
+                    <h3 class="work__title">work title 5</h3>
+                    <span class="work__button">Explore <i class="uil uil-arrow-right work__button-icon"></i></span>
+
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Title 5</h3>
+                        <p class="details__description">(detail to be updated 5)</p>
+                        <ul class="details__info">
+                            <li>(active status) <span>(data insrt)5</span></li>
+                            <li>tech used <span>data 5</span></li>
+                            <li>work <span>working5</span></li>
+                            <li>data_insert <span><a href="#">55555555</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="work__card mix excel">
+                    <img src="assets/img/work-6.webp" alt="Work title 6 preview" class="work__img" loading="lazy" decoding="async">
+                    <h3 class="work__title">work title 6</h3>
+                    <span class="work__button">Explore <i class="uil uil-arrow-right work__button-icon"></i></span>
+
+                    <div class="portfolio__item-details">
+                        <h3 class="details__title">Title 6</h3>
+                        <p class="details__description">(detail to be updated 6)</p>
+                        <ul class="details__info">
+                            <li>(active status) <span>(data insrt)6</span></li>
+                            <li>tech used <span>data 6</span></li>
+                            <li>work <span>working6</span></li>
+                            <li>data_insert <span><a href="#">66666666</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Popup -->
+        <div class="portfolio__popup" role="dialog" aria-modal="true" aria-label="Project details">
+            <div class="portfolio__popup-inner">
+                <div class="portfolio__popup-content grid">
+                    <span class="portfolio__popup-close" aria-label="Close project details"><i class="uil uil-times"></i></span>
+                    <div class="pp__thumbnail">
+                        <img src="assets/img/work-1.webp" alt="Project preview" class="portfolio__popup-img">
+                    </div>
+                    <div class="portfolio__popup-info">
+                        <div class="portfolio__popup-subtitle">Featured - <span>Design</span></div>
+                        <div class="portfolio__popup-body">
+                            <h3 class="details__title">Title 1</h3>
+                            <p class="details__description">(detail to be updated)</p>
+                            <ul class="details__info">
+                                <li>(active status) <span>(data insrt)</span></li>
+                                <li>tech used <span>data</span></li>
+                                <li>work <span>working</span></li>
+                                <li>data_insert <span><a href="#">#######</a></span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--===== Services =====-->
+        <section class="services section" id="services">
+            <h2 data-heading="Services offered" class="section__title"><i class="fa-solid fa-cube contact__card-icon"></i> &nbsp;What I work with !!</h2>
+
+            <div class="services__container container grid">
+
+                <div class="services__content">
+                    <div>
+                        <i class="uil uil-edit services__icon"></i>
+                        <h3 class="services__title">Data<br>Cleaning :-</h3>
+                    </div>
+
+                    <span class="services__button"><strong>View more</strong>&nbsp;<i class="fa-solid fa-angles-right services__button-icon"></i></span>
+
+                    <div class="services__modal" role="dialog" aria-modal="true" aria-label="Data Cleaning">
+                        <div class="services__modal-content">
+                            <i class="uil uil-times services__modal-close" aria-label="Close"></i>
+
+                            <h3 class="services__modal-title">Data Cleaning</h3>
+                            <p class="services__modal-description">Transforming raw, unclean business data for further deep analysis.</p>
+
+                            <ul class="services__modal-services grid">
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Assessing overall dataset health.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Imputing or removing missing values.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Eliminating exact and fuzzy duplicates.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Standardizing date and text formats.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Correcting typos and spelling errors.</p></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__content">
+                    <div>
+                        <i class="uil uil-arrow services__icon"></i>
+                        <h3 class="services__title">Data Analysis<br>and Insights :-</h3>
+                    </div>
+
+                    <span class="services__button"><strong>View more</strong>&nbsp;<i class="fa-solid fa-angles-right services__button-icon"></i></span>
+
+                    <div class="services__modal" role="dialog" aria-modal="true" aria-label="Data Analysis and Insights">
+                        <div class="services__modal-content">
+                            <i class="uil uil-times services__modal-close" aria-label="Close"></i>
+
+                            <h3 class="services__modal-title">Data Analysis and Insights</h3>
+                            <p class="services__modal-description">Analyzing the data structure to prepare meaningful business insights.</p>
+
+                            <ul class="services__modal-services grid">
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Exploring underlying patterns and trends.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Engineering new variables and features.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Executing advanced statistical modeling techniques.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Writing calculated measures and formulas.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Preparing comprehensive business insight reports.</p></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__content">
+                    <div>
+                        <i class="uil uil-web-grid services__icon"></i>
+                        <h3 class="services__title">Business Insights<br>Dashboard :-</h3>
+                    </div>
+
+                    <span class="services__button"><strong>View more</strong>&nbsp;<i class="fa-solid fa-angles-right services__button-icon"></i></span>
+
+                    <div class="services__modal" role="dialog" aria-modal="true" aria-label="Business Insights Dashboard">
+                        <div class="services__modal-content">
+                            <i class="uil uil-times services__modal-close" aria-label="Close"></i>
+
+                            <h3 class="services__modal-title">Business Insights Dashboard</h3>
+                            <p class="services__modal-description">Preparing actionable business insights dashboards for impactful business growth.</p>
+
+                            <ul class="services__modal-services grid">
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Defining key performance indicators.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Selecting optimal visual chart types.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Building interactive filters and slicers.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Configuring scheduled data refresh pipelines.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Testing usability and stakeholder review.</p></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__content">
+                    <div>
+                        <i class="uil uil-pen services__icon"></i>
+                        <h3 class="services__title">Data Entry<br>with accuracy :-</h3>
+                    </div>
+
+                    <span class="services__button"><strong>View more</strong>&nbsp;<i class="fa-solid fa-angles-right services__button-icon"></i></span>
+
+                    <div class="services__modal" role="dialog" aria-modal="true" aria-label="Data Entry with accuracy">
+                        <div class="services__modal-content">
+                            <i class="uil uil-times services__modal-close" aria-label="Close"></i>
+
+                            <h3 class="services__modal-title">Data Entry with accuracy</h3>
+                            <p class="services__modal-description">Handling large-volume data entry with a high accuracy rate.</p>
+
+                            <ul class="services__modal-services grid">
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Ensuring strict confidentiality and security.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Cross-checking source files for errors.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Performing double-entry verification checks.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Maintaining consistent formatting across records.</p></li>
+                                <li class="services__modal-service"><i class="uil uil-check-circle services__modal-icon"></i><p class="services__modal-info">Capturing source documents into digital systems.</p></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== Testimonials =====-->
+        <section class="testimonials section">
+            <h2 data-heading="My clients say" class="section__title"><i class="fa-solid fa-ranking-star about__icon"></i>&nbsp;Client Reviews</h2>
+
+            <div class="testimonials__container container swiper">
+                <div class="swiper-wrapper">
+                    <div class="testimonial__card swiper-slide">
+                        <div class="testimonial__quote"><i class="bx bxs-quote-alt-left"></i></div>
+                        <p class="testimonial__description">A 2 Z</p>
+                        <h3 class="testimonial__date">D A T E 2026</h3>
+                        <div class="testimonial__profile">
+                            <img src="assets/img/client1.jpg" alt="Client 1" class="testimonial__profile-img" loading="lazy" decoding="async">
+                            <div class="testimonial__profile-data">
+                                <span class="testimonial__profile-name">Client N A M E 1</span>
+                                <span class="testimonial__profile-detail">Client position 1</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial__card swiper-slide">
+                        <div class="testimonial__quote"><i class="bx bxs-quote-alt-left"></i></div>
+                        <p class="testimonial__description">A 2 Z</p>
+                        <h3 class="testimonial__date">D A T E 2026</h3>
+                        <div class="testimonial__profile">
+                            <img src="assets/img/client2.jpg" alt="Client 2" class="testimonial__profile-img" loading="lazy" decoding="async">
+                            <div class="testimonial__profile-data">
+                                <span class="testimonial__profile-name">Client N A M E 2</span>
+                                <span class="testimonial__profile-detail">Client position 2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial__card swiper-slide">
+                        <div class="testimonial__quote"><i class="bx bxs-quote-alt-left"></i></div>
+                        <p class="testimonial__description">A 2 Z</p>
+                        <h3 class="testimonial__date">D A T E 2026</h3>
+                        <div class="testimonial__profile">
+                            <img src="assets/img/client3.jpg" alt="Client 3" class="testimonial__profile-img" loading="lazy" decoding="async">
+                            <div class="testimonial__profile-data">
+                                <span class="testimonial__profile-name">Client N A M E 3</span>
+                                <span class="testimonial__profile-detail">Client position 3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FIXED: pagination must sit OUTSIDE .swiper-wrapper -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!--===== Contact =====-->
+        <section class="contact section" id="contact">
+            <h2 data-heading="Get in touch" class="section__title"><i class="fa-solid fa-circle-user about__icon"></i>&nbsp;Contact Me</h2>
+
+            <div class="contact__container container grid">
+                <div class="contact__content">
+                    <div class="contact__info">
+
+                        <div class="contact__card">
+                            <i class="uil uil-envelope-edit contact__card-icon"></i>
+                            <h3 class="contact__card-title">Email</h3>
+                            <span class="contact__card-data">user@gmail.com</span>
+                            <!-- Replace with your real email address -->
+                            <a href="mailto:user@gmail.com" class="contact__button">
+                                <strong>Write me</strong>&nbsp;<i class="fa-solid fa-angles-right contact__button-icon"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="uil uil-whatsapp contact__card-icon"></i>
+                            <h3 class="contact__card-title">WhatsApp</h3>
+                            <span class="contact__card-data">##########</span>
+                            <!-- Replace 91XXXXXXXXXX with country code + number, no spaces or + -->
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="contact__button">
+                                <strong>Write me</strong>&nbsp;<i class="fa-solid fa-angles-right contact__button-icon"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="contact__content">
+                    <div class="contact__info">
+
+                        <div class="contact__card">
+                            <i class="fa-brands fa-linkedin-in contact__card-icon"></i>
+                            <h3 class="contact__card-title">LinkedIn</h3>
+                            <span class="contact__card-data">##############</span>
+                            <!-- Replace "#" with your LinkedIn profile URL -->
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="contact__button">
+                                <strong>Connect</strong>&nbsp;<i class="fa-solid fa-angles-right contact__button-icon"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="fa-brands fa-github contact__card-icon"></i>
+                            <h3 class="contact__card-title">GitHub</h3>
+                            <span class="contact__card-data">##########</span>
+                            <!-- Replace "#" with your GitHub profile URL -->
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="contact__button">
+                                <strong>Connect</strong>&nbsp;<i class="fa-solid fa-angles-right contact__button-icon"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== FOOTER =====-->
+        <footer class="footer">
+            <div class="footer__bg">
+                <div class="footer__container container grid">
+                    <div>
+                        <h2 class="footer__title"><strong>Hrishikesh</strong> <span><strong>Anand</strong></span></h2>
+                        <span class="footer__subtitle"><strong>Aspiring Data Analyst</strong></span>
+                    </div>
+
+                    <ul class="footer__links">
+                        <li><a href="#services" class="footer__link">Services</a></li>
+                        <li><a href="#work" class="footer__link">Work</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
+                    </ul>
+
+                    <div class="footer__socials">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>&nbsp;<i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>&nbsp;<i class="fa-solid fa-hashtag"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>&nbsp;<i class="fa-solid fa-code-branch"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <p class="footer__copy"><i class="fa-regular fa-copyright skills__icon"></i>Hrishikesh Anand. &nbsp;All rights reserved</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!--========== SCROLL UP ==========-->
+    <a href="#home" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+        <i class="uil uil-arrow-up"></i>
+    </a>
+
+    <!--========== MIXITUP FILTER ==========-->
+    <script src="https://cdn.jsdelivr.net/npm/mixitup@3/dist/mixitup.min.js"></script>
+
+    <!--========== SWIPER JS ==========-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--========== MAIN JS ==========-->
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
